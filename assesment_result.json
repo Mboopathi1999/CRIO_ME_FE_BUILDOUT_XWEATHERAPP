@@ -1,0 +1,6 @@
+{
+    "Test Case 1: Weather Application Tests - Search Functionality Tests - Enter City and Search": "TEST_STATUS_SUCCESS",
+    "Test Case 2: Weather Application Tests - Search Functionality Tests - Handle Invalid City Search": "TEST_STATUS_SUCCESS",
+    "Test Case 3: Weather Application Tests - UI State Tests - Display Loading State During Data Fetch": "TEST_STATUS_SUCCESS",
+    "Test Case 4: Weather Application Tests - UI State Tests - Display Weather Data After Fetch": "TEST_STATUS_SUCCESS"
+}
